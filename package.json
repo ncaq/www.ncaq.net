@@ -19,7 +19,7 @@
     "@types/node": "24.19.4",
     "lightningcss": "1.33.0",
     "npm-run-all2": "9.1.0",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "stylelint": "18.2.0",
     "stylelint-browser-compat": "1.0.0-beta.200",
     "stylelint-config-clean-order": "10.0.0",
