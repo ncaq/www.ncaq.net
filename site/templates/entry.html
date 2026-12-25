@@ -6,5 +6,12 @@
     $endif$
   </ul>
   <h1>$title$</h1>
-  $body$
+  $if(toc)$
+  <nav class="toc">
+    <details open="open">
+      <summary>目次</summary>
+      $toc$
+    </details>
+  </nav>
+  $endif$ $body$
 </article>

@@ -5,6 +5,7 @@ import Data.List.Split qualified as L
 import Escape
 import Hakyll
 import Himari hiding (Context)
+import Pandoc
 import Teaser
 import Timestamp
 import Title
@@ -23,6 +24,7 @@ entryContext =
           ]
    in mconcat
         [ context
+        , tocField
         , openGraphField "opengraph" context
         ]
  where

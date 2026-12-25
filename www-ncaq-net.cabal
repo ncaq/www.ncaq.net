@@ -69,6 +69,7 @@ executable www-ncaq-net
     hakyll >=4.16.8.0 && <4.18,
     himari >=1.1.6.2 && <1.2,
     network,
+    network-uri,
     pandoc >=3.7.0.2 && <4,
     regex-tdfa,
     split,
