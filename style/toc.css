@@ -1,0 +1,32 @@
+/* CSS変数を見ているため、ちゃんとcolor-schemeは尊重しているのでルールを無効化。 */
+/* stylelint-disable a11y/media-prefers-color-scheme */
+.toc {
+  /* 枠線の分だけ`max-width`をはみ出して横スクロールが発生しないように、枠線を幅に含めます。 */
+  box-sizing: border-box;
+
+  /* 短い目次が画面幅いっぱいに広がらないように内容の幅に合わせます。 */
+  width: fit-content;
+  max-width: 100%;
+
+  /* 目次は本文ではないので、本文と区別できるように枠で囲みます。 */
+  border: 1px solid var(--m-border);
+
+  > details[open] {
+    /* 開いた`details`の既定の背景色は目次全体に敷くには濃くてリンクが読みにくいので薄くします。 */
+    background-color: var(--m-bg-dim);
+  }
+
+  summary {
+    padding: 0.5rem 1rem;
+  }
+
+  ul {
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+
+  > details > ul {
+    padding-right: 1rem;
+    padding-bottom: 0.5rem;
+  }
+}
